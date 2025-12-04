@@ -1,0 +1,36 @@
+(* Test REPEAT-UNTIL and multi-variable assignment *)
+PROGRAM Calculate;
+VAR count: INTEGER;
+    total: INTEGER;
+    avg: INTEGER;
+    x: INTEGER;
+    y: INTEGER;
+BEGIN
+  (* Test multi-assignment with simple values *)
+  count, total := 5, 20;
+  
+  (* REPEAT-UNTIL for countdown *)
+  REPEAT
+    count := count - 1;
+    total := total + count
+  UNTIL count <= 0;
+  
+  (* Multi-assignment with expressions *)
+  x, y, avg := 15, 25, total;
+  
+  (* REPEAT-UNTIL with condition checking *)
+  REPEAT
+    x := x + 2;
+    y := y - 3
+  UNTIL x >= y;
+  
+  (* Nested REPEAT with multi-variable updates *)
+  count, total := 1, 0;
+  REPEAT
+    total := total + count;
+    REPEAT
+      x := x - 1
+    UNTIL x = 10;
+    count, x := count + 1, x + 5
+  UNTIL count > 5
+END.

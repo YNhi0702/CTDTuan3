@@ -1,0 +1,216 @@
+Parsing a Program ....
+2-1:KW_PROGRAM
+2-9:TK_IDENT(RepeatTest)
+2-19:SB_SEMICOLON
+Parsing a Block ....
+3-1:KW_VAR
+3-5:TK_IDENT(counter)
+3-12:SB_COLON
+3-14:KW_INTEGER
+3-21:SB_SEMICOLON
+4-5:TK_IDENT(result)
+4-11:SB_COLON
+4-13:KW_INTEGER
+4-20:SB_SEMICOLON
+5-5:TK_IDENT(flag)
+5-9:SB_COLON
+5-11:KW_INTEGER
+5-18:SB_SEMICOLON
+Parsing subtoutines ....
+Subtoutines parsed ....
+6-1:KW_BEGIN
+Parsing an assign statement ....
+8-3:TK_IDENT(counter)
+8-11:SB_ASSIGN
+Parsing an expression
+8-14:TK_NUMBER(1)
+Expression parsed
+Assign statement parsed ....
+8-15:SB_SEMICOLON
+Parsing a repeat statement ....
+9-3:KW_REPEAT
+Parsing an assign statement ....
+10-5:TK_IDENT(counter)
+10-13:SB_ASSIGN
+Parsing an expression
+10-16:TK_IDENT(counter)
+10-24:SB_PLUS
+10-26:TK_NUMBER(1)
+Expression parsed
+Assign statement parsed ....
+11-3:KW_UNTIL
+Parsing an expression
+11-9:TK_IDENT(counter)
+Expression parsed
+11-17:SB_EQ
+Parsing an expression
+11-19:TK_NUMBER(10)
+Expression parsed
+Repeat statement parsed ....
+11-21:SB_SEMICOLON
+Parsing an assign statement ....
+14-3:TK_IDENT(result)
+14-10:SB_ASSIGN
+Parsing an expression
+14-13:TK_NUMBER(0)
+Expression parsed
+Assign statement parsed ....
+14-14:SB_SEMICOLON
+Parsing an assign statement ....
+15-3:TK_IDENT(counter)
+15-11:SB_ASSIGN
+Parsing an expression
+15-14:TK_NUMBER(1)
+Expression parsed
+Assign statement parsed ....
+15-15:SB_SEMICOLON
+Parsing a repeat statement ....
+16-3:KW_REPEAT
+Parsing an assign statement ....
+17-5:TK_IDENT(result)
+17-12:SB_ASSIGN
+Parsing an expression
+17-15:TK_IDENT(result)
+17-22:SB_PLUS
+17-24:TK_IDENT(counter)
+Expression parsed
+Assign statement parsed ....
+17-31:SB_SEMICOLON
+Parsing an assign statement ....
+18-5:TK_IDENT(counter)
+18-13:SB_ASSIGN
+Parsing an expression
+18-16:TK_IDENT(counter)
+18-24:SB_PLUS
+18-26:TK_NUMBER(1)
+Expression parsed
+Assign statement parsed ....
+19-3:KW_UNTIL
+Parsing an expression
+19-9:TK_IDENT(counter)
+Expression parsed
+19-17:SB_GT
+Parsing an expression
+19-19:TK_NUMBER(5)
+Expression parsed
+Repeat statement parsed ....
+19-20:SB_SEMICOLON
+Parsing an assign statement ....
+22-3:TK_IDENT(counter)
+22-11:SB_ASSIGN
+Parsing an expression
+22-14:TK_NUMBER(0)
+Expression parsed
+Assign statement parsed ....
+22-15:SB_SEMICOLON
+Parsing a repeat statement ....
+23-3:KW_REPEAT
+Parsing an assign statement ....
+24-5:TK_IDENT(counter)
+24-13:SB_ASSIGN
+Parsing an expression
+24-16:TK_IDENT(counter)
+24-24:SB_PLUS
+24-26:TK_NUMBER(1)
+Expression parsed
+Assign statement parsed ....
+24-27:SB_SEMICOLON
+Parsing an assign statement ....
+25-5:TK_IDENT(flag)
+25-10:SB_ASSIGN
+Parsing an expression
+25-13:TK_NUMBER(0)
+Expression parsed
+Assign statement parsed ....
+25-14:SB_SEMICOLON
+Parsing a repeat statement ....
+26-5:KW_REPEAT
+Parsing an assign statement ....
+27-7:TK_IDENT(flag)
+27-12:SB_ASSIGN
+Parsing an expression
+27-15:TK_IDENT(flag)
+27-20:SB_PLUS
+27-22:TK_NUMBER(1)
+Expression parsed
+Assign statement parsed ....
+28-5:KW_UNTIL
+Parsing an expression
+28-11:TK_IDENT(flag)
+Expression parsed
+28-16:SB_EQ
+Parsing an expression
+28-18:TK_NUMBER(3)
+Expression parsed
+Repeat statement parsed ....
+29-3:KW_UNTIL
+Parsing an expression
+29-9:TK_IDENT(counter)
+Expression parsed
+29-17:SB_GE
+Parsing an expression
+29-20:TK_NUMBER(3)
+Expression parsed
+Repeat statement parsed ....
+29-21:SB_SEMICOLON
+Parsing an assign statement ....
+32-3:TK_IDENT(result)
+32-10:SB_ASSIGN
+Parsing an expression
+32-13:TK_NUMBER(100)
+Expression parsed
+Assign statement parsed ....
+32-16:SB_SEMICOLON
+Parsing a repeat statement ....
+33-3:KW_REPEAT
+Parsing an assign statement ....
+34-5:TK_IDENT(result)
+34-12:SB_ASSIGN
+Parsing an expression
+34-15:TK_IDENT(result)
+34-22:SB_MINUS
+34-24:TK_NUMBER(7)
+Expression parsed
+Assign statement parsed ....
+35-3:KW_UNTIL
+Parsing an expression
+35-9:TK_IDENT(result)
+Expression parsed
+35-16:SB_LT
+Parsing an expression
+35-18:TK_NUMBER(50)
+Expression parsed
+Repeat statement parsed ....
+35-20:SB_SEMICOLON
+Parsing an assign statement ....
+38-3:TK_IDENT(counter)
+38-11:SB_ASSIGN
+Parsing an expression
+38-14:TK_NUMBER(20)
+Expression parsed
+Assign statement parsed ....
+38-16:SB_SEMICOLON
+Parsing a repeat statement ....
+39-3:KW_REPEAT
+Parsing an assign statement ....
+40-5:TK_IDENT(counter)
+40-13:SB_ASSIGN
+Parsing an expression
+40-16:TK_IDENT(counter)
+40-24:SB_MINUS
+40-26:TK_NUMBER(2)
+Expression parsed
+Assign statement parsed ....
+41-3:KW_UNTIL
+Parsing an expression
+41-9:TK_IDENT(counter)
+Expression parsed
+41-17:SB_LE
+Parsing an expression
+41-20:TK_NUMBER(10)
+Expression parsed
+Repeat statement parsed ....
+42-1:KW_END
+Block parsed!
+42-4:SB_PERIOD
+Program parsed!

@@ -1,0 +1,42 @@
+(* Test REPEAT-UNTIL statement *)
+PROGRAM RepeatTest;
+VAR counter: INTEGER;
+    result: INTEGER;
+    flag: INTEGER;
+BEGIN
+  (* Test 1: Simple REPEAT-UNTIL *)
+  counter := 1;
+  REPEAT
+    counter := counter + 1
+  UNTIL counter = 10;
+  
+  (* Test 2: REPEAT-UNTIL with multiple statements *)
+  result := 0;
+  counter := 1;
+  REPEAT
+    result := result + counter;
+    counter := counter + 1
+  UNTIL counter > 5;
+  
+  (* Test 3: Nested REPEAT-UNTIL *)
+  counter := 0;
+  REPEAT
+    counter := counter + 1;
+    flag := 0;
+    REPEAT
+      flag := flag + 1
+    UNTIL flag = 3
+  UNTIL counter >= 3;
+  
+  (* Test 4: REPEAT-UNTIL with different conditions *)
+  result := 100;
+  REPEAT
+    result := result - 7
+  UNTIL result < 50;
+  
+  (* Test 5: REPEAT-UNTIL with compound condition *)
+  counter := 20;
+  REPEAT
+    counter := counter - 2
+  UNTIL counter <= 10
+END.

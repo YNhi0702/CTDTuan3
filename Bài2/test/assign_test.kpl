@@ -1,0 +1,36 @@
+(* Test multi-variable assignment *)
+PROGRAM AssignTest;
+VAR a: INTEGER;
+    b: INTEGER;
+    c: INTEGER;
+    d: INTEGER;
+    e: INTEGER;
+BEGIN
+  (* Test 1: Two variables assignment *)
+  a, b := 10, 20;
+  
+  (* Test 2: Three variables assignment *)
+  a, b, c := 5, 15, 25;
+  
+  (* Test 3: Four variables assignment *)
+  a, b, c, d := 100, 200, 300, 400;
+  
+  (* Test 4: Five variables assignment *)
+  a, b, c, d, e := 1, 2, 3, 4, 5;
+  
+  (* Test 5: Assignment with arithmetic expressions *)
+  a, b := a + 10, b - 5;
+  
+  (* Test 6: Assignment with more complex expressions *)
+  c, d := a + b, c * 2;
+  
+  (* Test 7: Assignment with parentheses *)
+  a, b := (c + d) - 10, a + b;
+  
+  (* Test 8: Mixed single and multi-assignment *)
+  e := 50;
+  a, b := e + 10, e * 2;
+  
+  (* Test 9: Multi-assignment with all expression types *)
+  c, d, e := a - b, b + c, d * 2
+END.
